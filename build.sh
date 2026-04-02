@@ -1,0 +1,1 @@
+gcc inference.c -o demo_run     -I /usr/include/npu/include     -L /usr/lib     -lmtnnrt -lrt -lm
