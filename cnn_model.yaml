@@ -1,0 +1,11 @@
+Name: "cnn_model"
+ModelPath: "./cnn_model.onnx"
+algorithm: 'normal'
+quant_type: 'uint8'
+quantizer: 'asymmetric_affine'
+hybrid: false
+static_quantization: false
+force_fp32input_list: "false"
+force_fp32output_list: "true"
+perf_collect_enable: false
+UseSingleCore: 1
